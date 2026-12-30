@@ -1,0 +1,5 @@
+[project]
+name = "hw1-git"
+version = "0.1.0"
+requires-python = "==3.12.*"
+dependencies = ["sentence-transformers==5.1.2", "transformers==4.56.2", "torch==2.16.0"]
